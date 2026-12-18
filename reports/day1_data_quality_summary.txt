@@ -1,0 +1,27 @@
+# Day 1 Data Quality Summary
+
+Loaded **10** provided CSV datasets from `data\raw`.
+
+## Dataset Overview
+- `1788499980509-304c1255-08_investor_transactions.csv`: 32,778 rows x 13 cols | null cells: 0 | duplicate rows: 0
+- `1788499982117-e3d6ab98-09_portfolio_holdings.csv`: 322 rows x 8 cols | null cells: 0 | duplicate rows: 0
+- `1788499982615-f9647ab2-10_benchmark_indices.csv`: 8,050 rows x 3 cols | null cells: 0 | duplicate rows: 0
+- `1788499983024-b042c300-01_fund_master.csv`: 40 rows x 15 cols | null cells: 0 | duplicate rows: 0
+- `1788499983331-4389156d-02_nav_history.csv`: 46,000 rows x 3 cols | null cells: 0 | duplicate rows: 0
+- `1788499984134-b0cbf625-03_aum_by_fund_house.csv`: 90 rows x 5 cols | null cells: 0 | duplicate rows: 0
+- `1788499984405-d702a6c6-04_monthly_sip_inflows.csv`: 48 rows x 6 cols | null cells: 12 | duplicate rows: 0
+- `1788499984721-4b860901-05_category_inflows.csv`: 144 rows x 3 cols | null cells: 0 | duplicate rows: 0
+- `1788499985036-da4a0c4a-06_industry_folio_count.csv`: 21 rows x 6 cols | null cells: 0 | duplicate rows: 0
+- `1788499985420-bb134abf-07_scheme_performance.csv`: 40 rows x 19 cols | null cells: 0 | duplicate rows: 0
+
+## Fund Master Exploration
+- Unique fund_house (`fund_house`): 10
+- Unique category (`category`): 2
+- Unique sub_category (`sub_category`): 12
+- AMFI code (`amfi_code`): 40 unique, all_numeric=True, lengths={6: 40}
+
+## AMFI Code Validation
+- Unique codes in `fund_master`: 40
+- Unique codes in `nav_history`: 40
+- Missing in `nav_history`: 0
+- Extra in `nav_history`: 0
